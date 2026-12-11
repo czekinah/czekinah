@@ -41,9 +41,55 @@ I've written for a living for eight years: taglines, TV and radio scripts, SEO a
 
 This year I also became a certified data engineer. Now I can build the pipelines behind the numbers I used to chase.
 
-The full story, with a cat that walks the trail with you: [czekinah.github.io](https://czekinah.github.io/)
+The full story, with a cat that walks the trail with you: [czekinah.github.io](https://czekinah.github.io/). Freshly updated with work from Straker and Amare, verified badges, and lofi music while you read.
 
 > *"I built structures for stories for eight years. Rows and columns are just stricter paragraphs."*
+
+<br>
+
+## `$ whoami --visitor`
+
+Who's visiting? Open the one that fits you.
+
+<details>
+<summary><strong>💼 I'm hiring</strong></summary>
+<br>
+
+The short version:
+
+* **8 years in copy**: Xiklab Digital, Ogilvy, Straker, and now Amare Group, where I lead a team of writers for the first time
+* **Direct response**: ads, landing pages and Klaviyo email for two skincare brands, in Taglish
+* **Results**: 291% sales growth, 884% reach vs KPI, #1 Google rankings, 124% of the email target in my first full month at Amare
+* **Certified**: AWS Cloud Practitioner and Databricks Data Engineer Associate
+
+Fastest way to see everything: open [czekinah.github.io](https://czekinah.github.io/) and tap **Recruiter mode** (top right). Or just email me: tolentino.czekinah@gmail.com
+
+</details>
+
+<details>
+<summary><strong>✍️ I'm a writer or marketer</strong></summary>
+<br>
+
+Hi, fellow word person. My campaign work lives on [Behance](https://www.behance.net/czekinah), and the newer direct response and B2B work is on [my site](https://czekinah.github.io/).
+
+If you're thinking about learning data too: I started with zero code in 2026. SQL came first, then Python, then pipelines. Happy to tell you what worked and what didn't. Find me on [LinkedIn](https://www.linkedin.com/in/czekinah/).
+
+</details>
+
+<details>
+<summary><strong>🧪 I'm a data person</strong></summary>
+<br>
+
+Welcome. Here's what I've built so far:
+
+* [Road to Purr-fection](https://czekinah.github.io/databricks-de-associate-reviewer/): a Databricks DE Associate reviewer I made for my batch, 91 original questions
+* [aws-restart-labs](https://github.com/czekinah/aws-restart-labs): 43 labs, 7 written up with the commands and the failures
+* [ftw-de-journal](https://github.com/czekinah/ftw-de-journal): one entry per FTW Saturday, unpolished on purpose
+* [SQL Scratching Post](https://czekinah.github.io/games/): 10 SQL questions in a cat game. Beat my score?
+
+Next on my bench: modeling eight years of my own campaign results as a star schema.
+
+</details>
 
 <br>
 
@@ -243,6 +289,20 @@ A few campaigns from the writer era. Click any cover to see the full project.
 * Data Manipulation with pandas (AI native version)
 
 </details>
+
+<br>
+
+## `$ ./feed_cat --for-real`
+
+This one is real. Click the button below, then press **Submit new issue**. A little bot counts your treat, puts you on the scoreboard and closes the issue for you. It takes about a minute. (You'll need to be signed in to GitHub.)
+
+[![Feed the cat](https://img.shields.io/badge/%F0%9F%90%9F%20Feed%20the%20cat-FF69B4?style=for-the-badge&labelColor=43223B)](https://github.com/czekinah/czekinah/issues/new?title=feed+the+cat&body=%F0%9F%90%9F+Just+press+Submit.+The+cat+does+the+rest.)
+
+<!--CAT:START-->
+**Treats served: 0** &nbsp;·&nbsp; purr level: **hungry**
+
+Top feeders: nobody yet. Be the first!
+<!--CAT:END-->
 
 <br>
 
