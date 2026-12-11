@@ -1,0 +1,79 @@
+# Feed the cat: a visitor opens an issue titled "feed the cat",
+# this job counts the treat, updates the scoreboard in README.md,
+# thanks them and closes the issue. No secrets, no outside services.
+name: feed the cat
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: feed-cat
+  cancel-in-progress: false
+
+jobs:
+  feed:
+    if: startsWith(github.event.issue.title, 'feed the cat')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: count the treat
+        env:
+          FEEDER: ${{ github.event.issue.user.login }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re
+          login = re.sub(r'[^A-Za-z0-9-]', '', os.environ.get('FEEDER', ''))[:39] or 'someone'
+          path = '.github/cat.json'
+          data = {'total': 0, 'feeders': {}}
+          if os.path.exists(path):
+              with open(path) as f:
+                  data = json.load(f)
+          data['total'] += 1
+          data['feeders'][login] = data['feeders'].get(login, 0) + 1
+          with open(path, 'w') as f:
+              json.dump(data, f, indent=2, sort_keys=True)
+          t = data['total']
+          mood = 'hungry' if t < 5 else 'snacking' if t < 25 else 'content' if t < 100 else 'food coma'
+          top = sorted(data['feeders'].items(), key=lambda kv: (-kv[1], kv[0].lower()))[:5]
+          board = ' · '.join(f'[@{u}](https://github.com/{u}) ({n})' for u, n in top)
+          block = ('<!--CAT:START-->\n'
+                   f'**Treats served: {t}** &nbsp;·&nbsp; purr level: **{mood}** &nbsp;·&nbsp; last fed by [@{login}](https://github.com/{login})\n\n'
+                   f'Top feeders: {board}\n'
+                   '<!--CAT:END-->')
+          with open('README.md', encoding='utf-8') as f:
+              readme = f.read()
+          readme = re.sub(r'<!--CAT:START-->.*?<!--CAT:END-->', lambda m: block, readme, flags=re.S)
+          with open('README.md', 'w', encoding='utf-8') as f:
+              f.write(readme)
+          with open(os.environ['GITHUB_ENV'], 'a') as f:
+              f.write(f'SAFE_LOGIN={login}\n')
+          PY
+
+      - name: save the scoreboard
+        run: |
+          git config user.name "purr-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md .github/cat.json
+          git commit -m "treat from @${SAFE_LOGIN}" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 3; done
+
+      - name: say thanks and close
+        uses: actions/github-script@v7
+        with:
+          script: |
+            await github.rest.issues.createComment({
+              ...context.repo,
+              issue_number: context.issue.number,
+              body: 'Nom nom nom. Thank you for the treat! 🐾 Your name is on the scoreboard: https://github.com/czekinah'
+            });
+            await github.rest.issues.update({
+              ...context.repo,
+              issue_number: context.issue.number,
+              state: 'closed'
+            });
