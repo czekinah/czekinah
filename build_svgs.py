@@ -148,8 +148,8 @@ def hero(t, name):
 </g>
 
 <text x="40" y="190" class="sub" font-size="17" fill="{t['ink']}">One life, two render modes:</text>
-<text x="40" y="214" class="sub" font-size="17" fill="{t['ink']}">creative writer <tspan fill="{t['ink_soft']}">&amp;</tspan> data engineer in training.</text>
-<text x="40" y="246" class="mono sub2" font-size="12.5" fill="{t['ink_soft']}">// psst. I also speak SQL.  //  7+ yrs copy  ·  DR copywriter @ Amare  ·  FTW B12  ·  AWS re/Start  ·  DataCamp certified</text>
+<text x="40" y="214" class="sub" font-size="17" fill="{t['ink']}">creative writer <tspan fill="{t['ink_soft']}">&amp;</tspan> certified data engineer.</text>
+<text x="40" y="246" class="mono sub2" font-size="12.5" fill="{t['ink_soft']}">// psst. I also speak SQL.  //  8 yrs copy  ·  DR copywriter @ Amare  ·  AWS + Databricks certified</text>
 
 {cat(t, 760, 150, 1.25)}
 """
@@ -177,7 +177,7 @@ def receipts(t):
     items = [("291%", "sales growth", "on my best campaign", 0.92),
              ("884%", "reach vs. KPI", "overdelivered", 1.0),
              ("#1", "Google rankings", "from search ad copy", 0.78),
-             ("7+", "years", "agencies + B2B SaaS", 0.66)]
+             ("8+", "years", "agencies + B2B SaaS", 0.66)]
     cw, gap, x0, y0 = 198, 16, 40, 58
     body = f'<rect width="{W}" height="{H}" rx="{t["radius"]+4}" fill="{t["bg"]}"/>'
     body += f'<text x="40" y="34" class="mono" font-size="14" fill="{t["ink_soft"]}">$ psql -c "SELECT metric, value FROM writer_era WHERE brag = TRUE;"  <tspan fill="{t["comment"]}">-- the receipts</tspan></text>'
@@ -198,7 +198,7 @@ def receipts(t):
   .num {{ opacity: 0; animation: pop 0.6s ease-out forwards; }}
   @keyframes pop {{ 0% {{ opacity: 0; transform: translateY(10px); }} 70% {{ transform: translateY(-3px); }} 100% {{ opacity: 1; transform: translateY(0); }} }}
 """
-    return svg(W, H, body, style, t, "The receipts: 291% sales growth, 884% reach vs KPI, #1 Google rankings, 7+ years.")
+    return svg(W, H, body, style, t, "The receipts: 291% sales growth, 884% reach vs KPI, #1 Google rankings, 8+ years.")
 
 # ----------------------------------------------------------------------------
 def skills(t):
@@ -210,7 +210,7 @@ def skills(t):
              ("SEO & search", "copy that ranks + clicks", "w"),
              ("Databricks", "lakehouse, Spark SQL, ETL", "d"),
              ("Content strategy", "calendars, series, funnels", "w"),
-             ("AWS Cloud", "re/Start scholar, hands-on", "d")]
+             ("AWS Cloud", "certified cloud practitioner", "d")]
     awake = "d" if not t["blob"] else "w"   # engineer mode wakes data tiles first
     cw, chh, gap, x0, y0 = 198, 78, 16, 40, 56
     body = f'<rect width="{W}" height="{H}" rx="{t["radius"]+4}" fill="{t["bg"]}"/>'
@@ -240,12 +240,12 @@ def skills(t):
 # ----------------------------------------------------------------------------
 def gitlog(t):
     W, H = 900, 298
-    commits = [("c3rt1fy", "(HEAD -> data-engineering)", "feat: DataCamp Associate Data Engineer, certified"),
-               ("f00dcat", "", "feat: FTW Foundation Batch 12 + AWS re/Start Batch 29"),
-               ("d1r3ct0", "", "feat: join Amare Group as DR copywriter & quality lead"),
-               ("c0ffee7", "", "refactor: campaigns/ -> pipelines/ (breaking change, worth it)"),
-               ("b1gp1v0", "", "fix: stop calling it a career change, call it a schema migration"),
-               ("7yrs4go", "", "init: seven years of agency + B2B SaaS copywriting")]
+    commits = [("c10ud99", "(HEAD -> data-engineering)", "feat: AWS Certified Cloud Practitioner"),
+               ("db1ce55", "", "feat: Databricks Certified Data Engineer Associate"),
+               ("9radd12", "", "merge: graduate FTW Foundation B12 + AWS re/Start B29"),
+               ("c3rt1fy", "", "feat: DataCamp Associate Data Engineer, certified"),
+               ("d1r3ct0", "", "feat: first team lead role, Amare Group"),
+               ("8yrs4go", "", "init: eight years of agency + B2B SaaS copywriting")]
     body = f'<rect width="{W}" height="{H}" rx="{t["radius"]+4}" fill="{t["bg"]}"/>'
     body += f'<text x="40" y="34" class="mono" font-size="14" fill="{t["ink_soft"]}">$ git log --oneline careers/czekinah   <tspan fill="{t["comment"]}">// the plot twist, rendered as a commit history</tspan></text>'
     y0, step, lx = 70, 36, 56
@@ -278,7 +278,7 @@ def gitlog(t):
 # ----------------------------------------------------------------------------
 def catalytics(t):
     W, H = 900, 242
-    rows = [("coffee_today", "3.5 cups", 0.7), ("words_written", "2,400", 0.8), ("queries_run", "17", 0.34),
+    rows = [("coffee_today", "0 cups", 0.02), ("words_written", "2,400", 0.8), ("queries_run", "17", 0.34),
             ("purr_level", "58%", 0.58), ("datacamp_courses", "99", 0.99), ("cats_petted", "∞", 1.0)]
     body = f'<rect width="{W}" height="{H}" rx="{t["radius"]+4}" fill="{t["bg"]}"/>'
     body += card_rect(t, 40, 20, W-80, H-40)
@@ -326,7 +326,7 @@ def divider(t):
 # ----------------------------------------------------------------------------
 def footer(t):
     W, H = 900, 64
-    line = "Czekinah Tolentino  //  one life, two render modes  //  uptime: 7 years and counting  //  powered by strawberry milkshake  //  "
+    line = "Czekinah Tolentino  //  one life, two render modes  //  uptime: 8 years and counting  //  powered by strawberry milkshake  //  "
     body = f'<rect width="{W}" height="{H}" rx="{t["radius"]+4}" fill="{t["bg"]}"/>'
     body += f'<clipPath id="fc"><rect x="0" y="0" width="{W}" height="{H}"/></clipPath>'
     body += f'<g clip-path="url(#fc)"><g class="marq">'
