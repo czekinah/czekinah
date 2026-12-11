@@ -67,6 +67,30 @@ The full story, with a cat that walks the trail with you: [czekinah.github.io](h
 
 <br>
 
+## `$ ls certs/ --verified`
+
+<a href="https://aws.amazon.com/verification"><img src="https://images.credly.com/size/680x680/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner badge" title="AWS Certified Cloud Practitioner, Dec 2026" height="130"></a>&nbsp;&nbsp;&nbsp;
+<a href="https://credentials.databricks.com/3008a405-155f-4886-aedb-e3615cea8588"><img src="https://templates.images.credential.net/17613128948123067507712718351377.png" alt="Databricks Certified Data Engineer Associate badge" title="Databricks Certified Data Engineer Associate, Nov 2026" height="130"></a>
+
+Click a badge to verify it. AWS validation number: `6032ee593de4414388285f99cb65c95a`
+
+<br>
+
+## `$ open behance/ --featured`
+
+A few campaigns from the writer era. Click any cover to see the full project.
+
+<a href="https://www.behance.net/gallery/108819835/Anti-Ngalay-Campaign-with-Pharex-B-Complex"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/b8c7f4108819835.Y3JvcCw4MDgsNjMyLDAsMA.png" alt="Pharex B-Complex: Anti-Ngalay" title="Pharex B-Complex: Anti-Ngalay" width="32%"></a>
+<a href="https://www.behance.net/gallery/162066073/Neozeps-Passionserye-with-Anne-Curtis"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/12ed1e162066073.Y3JvcCwxMDc0LDg0MCwwLDExNg.png" alt="Neozep: Passionserye" title="Neozep: Passionserye" width="32%"></a>
+<a href="https://www.behance.net/gallery/99391375/%28SEO%29-Search-Ads"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/ac661d99391375.Y3JvcCw4MDgsNjMyLDAsMA.png" alt="Search ads that rank" title="Search ads that rank" width="32%"></a>
+<a href="https://www.behance.net/gallery/89364407/Calamitips"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/09a64a89364407.Y3JvcCw4OTQsNzAwLDUzLDA.png" alt="Calamitips, Panahon TV" title="Calamitips, Panahon TV" width="32%"></a>
+<a href="https://www.behance.net/gallery/99513351/Say-Ritemed-Campaign"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/2652cd99513351.Y3JvcCw4MDgsNjMyLDAsMA.png" alt="Say RiteMed campaign" title="Say RiteMed campaign" width="32%"></a>
+<a href="https://www.behance.net/gallery/90002843/Ricola"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/44436390002843.Y3JvcCwxMjQ2LDk3NSwzNzYsNzQ.png" alt="Ricola content calendar" title="Ricola content calendar" width="32%"></a>
+
+[All 48 projects on Behance →](https://www.behance.net/czekinah)
+
+<br>
+
 ## `$ psql -c "SELECT * FROM writer_era;"`
 
 <picture>
