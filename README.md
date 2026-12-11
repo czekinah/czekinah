@@ -18,7 +18,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img alt="Czekinah Tolentino. One life, two render modes: creative writer and data engineer in training." src="assets/hero-dark.svg" width="100%">
+  <img alt="Czekinah Tolentino. One life, two render modes: creative writer and certified data engineer." src="assets/hero-dark.svg" width="100%">
 </picture>
 
 <picture>
@@ -33,13 +33,17 @@ FROM   the_right_place
 WHERE  it_actually_matters;
 ```
 
-**Direct Response Copywriter & Quality Lead @ Amare Group · Data Engineer in training**
+**Direct Response Copywriter & Quality Lead @ Amare Group · AWS & Databricks Certified**
 
-Seven years of writing for a living: taglines, TV and radio scripts, SEO articles, B2B SaaS copy. Today I write the ads for Zenith and Luxi and review every line the creative team ships. On Fridays and Saturdays I'm a scholar twice over, learning to build the pipelines behind the numbers I used to chase.
+Hi there, I'm Kinah! Thanks for stopping by my corner of GitHub.
 
-The long version, with a cat that walks the trail with you: [czekinah.github.io](https://czekinah.github.io/)
+I've written for a living for eight years: taglines, TV and radio scripts, SEO articles, B2B SaaS copy. Today I lead a team of writers for Zenith and Luxi. It's my first time as a team lead.
 
-> *"I built structures for stories for seven years. Rows and columns are just stricter paragraphs."*
+This year I also became a certified data engineer. Now I can build the pipelines behind the numbers I used to chase.
+
+The full story, with a cat that walks the trail with you: [czekinah.github.io](https://czekinah.github.io/)
+
+> *"I built structures for stories for eight years. Rows and columns are just stricter paragraphs."*
 
 <br>
 
@@ -53,12 +57,13 @@ The long version, with a cat that walks the trail with you: [czekinah.github.io]
 
 **`status --now`**
 
-* **Amare Group Inc.**: Direct Response Copywriter & Quality Lead for [Zenith](https://tryzenith.ph/) and [Luxi](https://tryluxi.ph/), since July 2026. Hooks, scripts, landing pages and Klaviyo emails in Taglish, plus the quality gate on everything the team ships
-* **FTW Foundation** Batch 12, with Accenture: SQL, data modeling, Databricks and dbt, one Saturday at a time
-* **AWS re/Start** Batch 29 (PHMAN29): 43 labs done, 72 knowledge checks at 100%
-* **DataCamp Associate Data Engineer**, certified September 2026, after 99 courses
-* Next exam: **Databricks Data Engineer Associate**, October 17, 2026. I built [Road to Purr-fection](https://czekinah.github.io/databricks-de-associate-reviewer/) so the whole batch can study with a cat
-* Writing about it every week on [LinkedIn](https://www.linkedin.com/in/czekinah/), and keeping the messy version in [ftw-de-journal](https://github.com/czekinah/ftw-de-journal)
+* **Amare Group Inc.**: Direct Response Copywriter & Quality Lead for [Zenith](https://tryzenith.ph/) and [Luxi](https://tryluxi.ph/), since July 2026. My first team lead role: I lead a team of writers and review everything we ship
+* **AWS Certified Cloud Practitioner**, December 2026
+* **Databricks Certified Data Engineer Associate**, November 2026. I built [Road to Purr-fection](https://czekinah.github.io/databricks-de-associate-reviewer/) so my whole batch could study with a cat
+* **DataCamp Associate Data Engineer**, September 2026, after 99 courses
+* **FTW Foundation** Batch 12 graduate, with Accenture. I led my capstone team, Buildabida
+* **AWS re/Start** Batch 29 (PHMAN29) graduate: 43 labs, 72 knowledge checks at 100%
+* The messy, week-by-week version of the FTW year lives in [ftw-de-journal](https://github.com/czekinah/ftw-de-journal)
 
 <br>
 
@@ -67,7 +72,7 @@ The long version, with a cat that walks the trail with you: [czekinah.github.io]
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/receipts-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/receipts-light.svg">
-  <img alt="The receipts: 291% sales growth on my best campaign, 884% reach vs KPI, #1 Google rankings from search copy, 7+ years across agencies and B2B SaaS" src="assets/receipts-dark.svg" width="100%">
+  <img alt="The receipts: 291% sales growth on my best campaign, 884% reach vs KPI, #1 Google rankings from search copy, 8+ years across agencies and B2B SaaS" src="assets/receipts-dark.svg" width="100%">
 </picture>
 
 <br>
@@ -80,7 +85,7 @@ The long version, with a cat that walks the trail with you: [czekinah.github.io]
   <img alt="Skills: copywriting, SQL, brand voice, Python, SEO and search, Databricks, content strategy, AWS Cloud" src="assets/skills-dark.svg" width="100%">
 </picture>
 
-**Building with (in training):**
+**Building with:**
 
 ![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -91,7 +96,7 @@ The long version, with a cat that walks the trail with you: [czekinah.github.io]
 ![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-**Writing & marketing stack (7+ years, now direct response):**
+**Writing & marketing stack (8 years, now direct response):**
 
 ![Direct Response](https://img.shields.io/badge/Direct%20Response-D81B7F?style=for-the-badge)
 ![Klaviyo](https://img.shields.io/badge/Klaviyo-0B0B0B?style=for-the-badge)
@@ -228,7 +233,7 @@ A very serious dashboard of very serious numbers. Feed the cat to see the metric
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/catalytics-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/catalytics-light.svg">
-  <img alt="Cat-alytics live dashboard: coffee today 3.5 cups, words written 2,400, queries run 17, purr level 58%, DataCamp courses 45, cats petted infinity" src="assets/catalytics-dark.svg" width="100%">
+  <img alt="Cat-alytics live dashboard: coffee today 0 cups, words written 2,400, queries run 17, purr level 58%, DataCamp courses 99, cats petted infinity" src="assets/catalytics-dark.svg" width="100%">
 </picture>
 
 `// interactive demo: user events update state, state re-renders the bars. that is the whole job, basically.`
@@ -279,9 +284,10 @@ welcome to purrfolio-sh v1.0 (meow-stable)
 ```
 Czekinah Tolentino
 Direct Response Copywriter & Quality Lead @ Amare Group (Zenith, Luxi).
-Copywriter for 7+ years (Ogilvy, Xiklab Digital, Straker).
-Data engineer in training (FTW Foundation B12, AWS re/Start B29).
-DataCamp Associate Data Engineer. Metro Manila. Open to freelance and collaborations.
+Copywriter for 8 years (Xiklab Digital, Ogilvy, Straker, Amare).
+AWS Certified Cloud Practitioner. Databricks Certified Data Engineer Associate.
+FTW Foundation B12 + AWS re/Start B29 graduate.
+Metro Manila. Open to freelance and collaborations.
 ```
 
 </details>
@@ -296,7 +302,7 @@ instacart_pipeline/          [IN REVIEW]  bronze → silver → gold → dashboa
 chinook_dimensional_model/   [PRESENTED]  star schema, defended in class
 nyc_mobility_dbt/            [IN PROGRESS] first dbt run, green
 aws_restart_labs/            [SHIPPED]    43 labs, 7 write-ups
-campaign_metrics_warehouse/  [DESIGNING]  seven years of campaign results as a star schema
+campaign_metrics_warehouse/  [DESIGNING]  eight years of campaign results as a star schema
 ```
 
 </details>
@@ -382,7 +388,7 @@ the cat approves of you.
 
 ## `$ ./say_hi --channel=any`
 
-For campaigns, content, data work, or a chat about the writer-to-data plot twist.
+Hiring for copy, data, or a bit of both? Want to ask about the switch? Say hi.
 `// recruiter-friendly. cat-approved. responds faster than a cold pipeline.`
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-czekinah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/czekinah/)
@@ -399,5 +405,5 @@ For campaigns, content, data work, or a chat about the writer-to-data plot twist
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
-  <img alt="Czekinah Tolentino. One life, two render modes. Uptime: 7 years and counting." src="assets/footer-dark.svg" width="100%">
+  <img alt="Czekinah Tolentino. One life, two render modes. Uptime: 8 years and counting." src="assets/footer-dark.svg" width="100%">
 </picture>
